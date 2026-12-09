@@ -1,26 +1,24 @@
 import { AiFillStar } from "react-icons/ai"
 import { BsFillBagHeartFill } from "react-icons/bs"
 
-function Card() {
+function Card({img, title, star, reviews, prevPrice, newPrice }) {
     return (
         <section className="card">
-            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Shoe" className="card-img" />
+            <img
+             src={img}alt={title} className="card-img" />
             <div className="card-details">
-                <h3 className="card-title">Shoe</h3>
+                <h3 className="card-title">{title}</h3>
                 <section className="card-reviews">
-                    <AiFillStar className="ratings-star" />
-                    <AiFillStar className="ratings-star" />
-                    <AiFillStar className="ratings-star" />
-                    <AiFillStar className="ratings-star" />
+                  {star} {star} {star} {star}
 
-                    <span className="total-reviews">4</span>
+                    <span className="total-reviews">{reviews}</span>
                 </section>
 
 
                 <section className="card-price">
                     <div className="price">
 
-                        <del>$300</del> 200
+                        <del>{prevPrice}</del> {newPrice}
                     </div>
                     <div className="bag">
                         <BsFillBagHeartFill className="bag-icon" />

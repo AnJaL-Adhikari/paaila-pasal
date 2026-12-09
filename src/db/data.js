@@ -36,7 +36,7 @@ const data = [
         category: "running"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500",
         title: "Puma RS-X",
         star: <AiFillStar className="rating-star" />,
         reviews: "(87 reviews)",
@@ -113,7 +113,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500",
         title: "Nike Air Jordan 1",
         star: <AiFillStar className="rating-star" />,
         reviews: "(245 reviews)",
@@ -190,7 +190,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
         title: "New Balance 327",
         star: <AiFillStar className="rating-star" />,
         reviews: "(119 reviews)",
@@ -267,7 +267,7 @@ const data = [
         category: "skateboarding"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500",
         title: "Converse Run Star Hike",
         star: <AiFillStar className="rating-star" />,
         reviews: "(115 reviews)",
@@ -344,7 +344,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500",
         title: "Nike Dunk Low",
         star: <AiFillStar className="rating-star" />,
         reviews: "(221 reviews)",
@@ -421,7 +421,7 @@ const data = [
         category: "skateboarding"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 4",
         star: <AiFillStar className="rating-star" />,
         reviews: "(198 reviews)",
@@ -498,7 +498,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "New Balance 550",
         star: <AiFillStar className="rating-star" />,
         reviews: "(177 reviews)",
@@ -575,7 +575,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 1 Mid",
         star: <AiFillStar className="rating-star" />,
         reviews: "(204 reviews)",
@@ -652,7 +652,7 @@ const data = [
         category: "running"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 11",
         star: <AiFillStar className="rating-star" />,
         reviews: "(231 reviews)",
@@ -729,7 +729,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 3",
         star: <AiFillStar className="rating-star" />,
         reviews: "(183 reviews)",
@@ -806,7 +806,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 5",
         star: <AiFillStar className="rating-star" />,
         reviews: "(165 reviews)",
@@ -883,7 +883,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 6",
         star: <AiFillStar className="rating-star" />,
         reviews: "(177 reviews)",
@@ -960,7 +960,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 7",
         star: <AiFillStar className="rating-star" />,
         reviews: "(141 reviews)",
@@ -1037,7 +1037,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 12",
         star: <AiFillStar className="rating-star" />,
         reviews: "(188 reviews)",
@@ -1114,7 +1114,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 13",
         star: <AiFillStar className="rating-star" />,
         reviews: "(174 reviews)",
@@ -1191,7 +1191,7 @@ const data = [
         category: "casual"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 14",
         star: <AiFillStar className="rating-star" />,
         reviews: "(163 reviews)",
@@ -1268,7 +1268,7 @@ const data = [
         category: "sneakers"
     },
     {
-        img: "https://images.unsplash.com/photo-1460353581641-37bADDab0fa2?w=500",
+        img: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=500",
         title: "Nike Air Jordan 2",
         star: <AiFillStar className="rating-star" />,
         reviews: "(149 reviews)",
