@@ -1,10 +1,10 @@
 import "./Products.css"
 import Card from "../components/Card"
-function Products({result}) {
+function Products({ result }) {
     return (
         <>
             <section className="card-container">
-               {result}
+                {result}
             </section>
         </>
     )

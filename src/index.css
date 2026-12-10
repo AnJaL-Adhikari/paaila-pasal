@@ -1,16 +1,16 @@
-*{
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    font-family: sans-serif;
 }
 
-a{
+a {
     text-decoration: none;
-    color:rgb(97,97,97)
+    color: rgb(97, 97, 97)
 }
 
-li{
+li {
     list-style: none;
 
 }
-

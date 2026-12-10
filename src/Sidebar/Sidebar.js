@@ -7,7 +7,7 @@ function Sidebar({ handleChange }) {
 
         <section className="sidebar">
             <div className="logo-container">
-                <h1>🛒</h1>
+             <h1></h1>
             </div>
 
             <Category handleChange={handleChange} />
